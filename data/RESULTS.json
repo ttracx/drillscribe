@@ -1,0 +1,43 @@
+{
+  "operating_threshold": 0.6221,
+  "gold_n": 200,
+  "gold_npt_rate": 0.32,
+  "zero_shot_auc_gold": 0.6973,
+  "at_threshold": {
+    "precision": 0.4393,
+    "recall": 0.7344,
+    "f1": 0.5497,
+    "flag_rate": 0.535
+  },
+  "ledger": {
+    "report_days": 120000,
+    "flagged": 56202,
+    "flag_rate": 0.4683,
+    "by_type": {
+      "equipment_failure": 48356,
+      "operation_failed": 5435,
+      "normal": 2106,
+      "hole_problem": 305
+    }
+  },
+  "adaptation": {
+    "zero_shot_auc": 0.6909,
+    "max_auc": 0.7963,
+    "keyword_baseline_auc": 0.6778,
+    "keyword_baseline_f1": 0.5217,
+    "fraction_of_gain_by_k": {
+      "20": 0.629,
+      "40": 0.771,
+      "60": 0.896,
+      "80": 0.935,
+      "100": 0.963,
+      "140": 1.0
+    }
+  },
+  "adapted_operating_point": {
+    "precision": 0.5908,
+    "recall": 0.5789,
+    "f1": 0.5817,
+    "auc": 0.786
+  }
+}
